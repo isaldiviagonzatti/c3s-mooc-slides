@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "node ./node_modules/@slidev/cli/bin/slidev.mjs prototype.md --port 3031 --open",
-    "build:site": "node ./node_modules/@slidev/cli/bin/slidev.mjs build prototype.md --without-notes --router-mode hash",
+    "build:site": "node ./node_modules/@slidev/cli/bin/slidev.mjs build prototype.md --router-mode hash",
     "export:pptx": "node ./node_modules/@slidev/cli/bin/slidev.mjs export --format pptx --with-clicks false",
     "export:pptx-editable": "node ./node_modules/@slidev/cli/bin/slidev.mjs export --format pptx-editable --with-clicks false --output slides-editable-export"
   },

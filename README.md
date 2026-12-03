@@ -5,6 +5,9 @@ Slides for the knowledge clip "Following climate hazards along the food supply c
 
 **View the slides:** https://isaldiviagonzatti.github.io/c3s-mooc-slides/ — use the arrow keys or Space to step through the clicks.
 
+**Read the script alongside:** [presenter view](https://isaldiviagonzatti.github.io/c3s-mooc-slides/#/presenter/1) (slide, next click and that slide's script) or
+[overview](https://isaldiviagonzatti.github.io/c3s-mooc-slides/#/overview) (every slide with its full script on one page).
+
 ## Run locally
 
 ```
@@ -18,7 +21,7 @@ The map, globe and scenes live in `components/story/` (`scenes.js` says what eac
 
 ## Outputs
 
-- **Web version:** `npm run build:site` builds it without speaker notes into `dist/`. Every push to `main` rebuilds it and publishes it to GitHub Pages (`.github/workflows/pages.yml`).
+- **Web version:** `npm run build:site` builds it, script included, into `dist/`. Every push to `main` rebuilds it and publishes it to GitHub Pages (`.github/workflows/pages.yml`).
 - **PowerPoint, one slide per click:** with the deck running, `node tools/make-pptx.mjs http://localhost:3031 <screenshot-folder> <out.pptx>`.
   Each slide is a screenshot at that click, and its notes hold only the script for that click.
 - **Icons:** `node tools/extract-icons.mjs` regenerates `components/story/icons.js` from the icon sets.
