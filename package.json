@@ -1,0 +1,32 @@
+{
+  "name": "c3s-weatherman-slides",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node ./node_modules/@slidev/cli/bin/slidev.mjs",
+    "build": "node ./node_modules/@slidev/cli/bin/slidev.mjs build",
+    "export:pptx": "node ./node_modules/@slidev/cli/bin/slidev.mjs export --format pptx --with-clicks false",
+    "export:pptx-editable": "node ./node_modules/@slidev/cli/bin/slidev.mjs export --format pptx-editable --with-clicks false --output slides-editable-export"
+  },
+  "devDependencies": {
+    "@iconify-json/fluent-emoji-flat": "^1.2.6",
+    "@iconify-json/glyphs-poly": "^1.2.0",
+    "@iconify-json/streamline-kameleon-color": "^1.2.3",
+    "@iconify-json/streamline-sharp-color": "^1.2.2",
+    "@slidev/cli": "53.2.1",
+    "@slidev/theme-default": "latest",
+    "mapshaper": "^0.8.17",
+    "playwright-chromium": "latest",
+    "pptxgenjs": "^4.0.1",
+    "sharp": "^0.35.6"
+  },
+  "dependencies": {
+    "d3-delaunay": "^6.0.6",
+    "d3-ease": "^3.0.2",
+    "d3-geo": "^3.1.2",
+    "d3-interpolate": "^3.0.2",
+    "d3-polygon": "^3.0.2",
+    "d3-shape": "^3.2.1",
+    "topojson-client": "^3.1.0"
+  }
+}
