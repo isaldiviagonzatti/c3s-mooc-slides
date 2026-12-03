@@ -1,19 +1,32 @@
-# C3S Weatherman Slidev template
+# Following climate hazards along the food supply chain
 
-Run `npm ci` and `npm run dev` in this folder. Open the local URL printed by Slidev. `npm run build` creates a static browser build in `dist`.
+Slides for the knowledge clip "Following climate hazards along the food supply chain with C3S data and the foodshed lens"
+(MOOC *Demystifying Climate Data*, module 8, section 8.4.1). Built with [Slidev](https://sli.dev).
 
-Edit `slides.md` to build a clip. The sample deck demonstrates the four recording layouts. It uses the clip topic and has placeholders for the presenter and narration.
+**View the slides:** https://isaldiviagonzatti.github.io/c3s-mooc-slides/ — use the arrow keys or Space to step through the clicks.
 
-| Layout | Use |
-| --- | --- |
-| `title-card` | Opening card with title, presenter and affiliation |
-| `weatherman` | Content with the right side reserved for the presenter |
-| `slide-only` | Fullscreen slide for voice-over |
-| `thank-you` | Closing card with attribution |
+## Run locally
 
-Set `presenterGuide: true` only while composing slides. Remove it before showing or exporting the deck. Put script excerpts in the ending HTML comment of each narrated slide. Keep title and closing cards free of narration per the studio guide. Add clip-specific sources and third-party credits before recording.
+```
+npm ci
+npm run dev        # opens the deck at http://localhost:3031
+```
 
-Run `npm run export:pptx` for one image-based PowerPoint slide per Slidev slide with speaker notes. The EduMedia Studio workflow may require the original PowerPoint master/layout metadata. Check with the studio before using this export for recording.
+The deck is `prototype.md`; the script for each slide is in its speaker notes, with `[click]` marking each click.
+The map, globe and scenes live in `components/story/` (`scenes.js` says what each click shows).
+`STORYBOARD.md` describes the design of each slide. `slides.md` is the original recording template, kept for reference.
 
+## Outputs
 
-Run `npm run export:pptx-editable` to export native text and supported shapes. Slidev can rasterize unsupported elements or fall back to an image for a slide. The authoring guide uses the silhouette crop from the original PowerPoint.
+- **Web version:** `npm run build:site` builds it without speaker notes into `dist/`. Every push to `main` rebuilds it and publishes it to GitHub Pages (`.github/workflows/pages.yml`).
+- **PowerPoint, one slide per click:** with the deck running, `node tools/make-pptx.mjs http://localhost:3031 <screenshot-folder> <out.pptx>`.
+  Each slide is a screenshot at that click, and its notes hold only the script for that click.
+- **Icons:** `node tools/extract-icons.mjs` regenerates `components/story/icons.js` from the icon sets.
+
+## Credits
+
+- Icons: [Fluent Emoji Flat](https://github.com/microsoft/fluentui-emoji) © Microsoft, MIT licence.
+  Barn, wind and waves: [Glyphs Poly](https://glyphs.fyi) by Goran Spasojevic, MIT licence.
+  Warehouse and farm field: [Streamline](https://www.streamlinehq.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), recoloured.
+- Maps: [Natural Earth](https://www.naturalearthdata.com) vector and relief data, public domain.
+- Slide template: Copernicus Climate Change Service (C3S) / ECMWF course template (`template-originals/`).
